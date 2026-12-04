@@ -1,3 +1,4 @@
+import random
 password_dict = ["+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"]
 
 password_dict2 = ["abc239817", "def982176", "ghi1982763" ,"jkl564532", "mno109287436"]
